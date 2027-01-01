@@ -1,0 +1,120 @@
+NNX Codec License
+Version 1.0, 2026
+
+Copyright (c) 2026 Paulo Cesar Barbosa Lima. All rights reserved.
+
+NNX (the "Software") is proprietary software distributed in binary form only.
+This license governs your use of the Software. By downloading, installing,
+copying, or using the Software, you agree to be bound by these terms. If you do
+not agree, do not use the Software.
+
+1. DEFINITIONS
+
+   "Software" means the NNX codec suite as distributed by the copyright holder,
+   including its command-line tools, libraries, SDKs, header files, and
+   accompanying files, in each case in the form provided.
+
+   "You" or "Licensee" means the individual or legal entity exercising rights
+   under this license.
+
+   "Affiliates" means all entities that control, are controlled by, or are under
+   common control with a party; their revenue and headcount are counted together.
+
+   "Small Entity" means (a) an individual acting in a personal capacity, or
+   (b) an organization, wherever located or incorporated, whose total annual
+   gross revenue, together with its Affiliates, is less than one million United
+   States dollars (US $1,000,000) or the equivalent in any other currency, and
+   which has fewer than fifty (50) employees and contractors in total. The US
+   dollar amount is used only as a common unit of measure; for an organization
+   that reports in another currency, revenue is converted at the average
+   exchange rate for the relevant financial year.
+
+   "Enterprise" means any Licensee that is not a Small Entity, regardless of the
+   country in which it is located or incorporated.
+
+   "Your Application" means a software product or service developed by You that
+   incorporates the Software as one component among others.
+
+2. FREE LICENSE (personal and small-scale use)
+
+   If You are an individual using the Software for personal, educational, or
+   other non-commercial purposes, or if You are a Small Entity, the copyright
+   holder grants You a royalty-free, worldwide, non-exclusive, non-transferable
+   license to:
+
+     (a) install and run the Software; and
+     (b) integrate the unmodified Software into Your Application and distribute
+         the unmodified Software binaries as part of Your Application.
+
+   This free license is subject to Sections 4 through 9.
+
+3. COMMERCIAL LICENSE (enterprise use)
+
+   If You are an Enterprise, You must obtain a paid commercial license from the
+   copyright holder before using the Software for any purpose, including
+   development, internal use, and distribution. Until such a license is granted,
+   an Enterprise has no right to use the Software under this license.
+
+   To obtain a commercial license, contact Paulo Cesar Barbosa Lima at
+   getnnx@outlook.com.
+
+4. RESTRICTIONS (apply to all licensees)
+
+   You may not:
+
+     (a) reverse engineer, decompile, disassemble, or otherwise attempt to
+         derive the source code, algorithms, data formats internals, or design
+         of the Software, except, and only to the extent, that this restriction
+         is expressly prohibited by applicable law;
+     (b) modify, translate, adapt, or create derivative works of the Software
+         binaries;
+     (c) remove, obscure, or alter any copyright, trademark, or other proprietary
+         notice in or on the Software;
+     (d) distribute, sell, rent, lease, sublicense, or otherwise make the
+         Software available to third parties on its own (that is, other than as
+         an incorporated component of Your Application), or offer the Software as
+         a hosted or managed service whose primary value is the functionality of
+         the Software; or
+     (e) use the name "NNX" or the name of the copyright holder to endorse or
+         promote any product without prior written permission.
+
+5. OWNERSHIP
+
+   The Software is licensed, not sold. The copyright holder retains all right,
+   title, and interest in and to the Software, including all intellectual
+   property rights. No rights are granted except those expressly set out in this
+   license.
+
+6. DISCLAIMER OF WARRANTY
+
+   THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF ANY
+   KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, AND NON-INFRINGEMENT.
+   THE ENTIRE RISK AS TO THE QUALITY AND PERFORMANCE OF THE SOFTWARE IS WITH YOU.
+
+7. LIMITATION OF LIABILITY
+
+   TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE
+   COPYRIGHT HOLDER BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL,
+   EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING BUT NOT LIMITED TO LOSS OF
+   DATA, PROFITS, OR BUSINESS INTERRUPTION) ARISING IN ANY WAY OUT OF THE USE OF
+   OR INABILITY TO USE THE SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH
+   DAMAGE.
+
+8. TERMINATION
+
+   This license terminates automatically and immediately if You breach any of
+   its terms. Upon termination, You must stop all use of the Software and destroy
+   all copies in Your possession. Sections 5 through 7, 9, and this Section 8
+   survive termination.
+
+9. GENERAL
+
+   If any provision of this license is held unenforceable, the remaining
+   provisions remain in full force. This license is the entire agreement between
+   You and the copyright holder regarding the Software and supersedes any prior
+   agreement regarding its subject matter. The copyright holder's failure to
+   enforce any provision is not a waiver of it.
+
+For commercial licensing inquiries, contact Paulo Cesar Barbosa Lima at
+getnnx@outlook.com.

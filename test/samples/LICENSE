@@ -1,0 +1,9 @@
+Sample media in this folder
+
+Images (saturn.png, jupiter.png, mars-surface.png) and the video (clip.mp4) are
+real imagery from NASA / NASA-JPL-Caltech, resized and trimmed for this kit.
+
+NASA media are generally not copyrighted and may be used freely for any purpose
+(see https://www.nasa.gov/nasa-brand-center/images-and-media/). They are included
+here only so the benchmark runs on real content out of the box. A credit to
+"NASA/JPL-Caltech" is appreciated but not required.
